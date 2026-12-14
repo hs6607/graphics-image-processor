@@ -17,3 +17,9 @@ Then open `http://localhost:8000` and use the on-screen controls to explore the 
 - JavaScript
 - p5.js
 - Pixel level image processing and convolution filters
+
+## Engineering notes
+
+- Image effects operate on pixel buffers directly, making the convolution and transformation steps visible rather than hiding them behind a third-party image-processing API.
+- The panorama workflow works from paired image inputs and exposes the intermediate processing through browser controls.
+- Keeping the project as a static p5.js application makes it easy to inspect and run without a build toolchain.
