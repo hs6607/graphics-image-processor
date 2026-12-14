@@ -4,7 +4,13 @@ An interactive image processing and panoramic stitching application built with J
 
 ## Run locally
 
-Open `index.html` through a local web server so the p5.js libraries and image assets load correctly.
+The project has no package installation step. From the project folder, start a local static server:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000` and use the on-screen controls to explore the image processing and panorama workflows. Opening `index.html` directly may prevent local image assets from loading in some browsers.
 
 ## Tech
 
